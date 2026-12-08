@@ -14,13 +14,13 @@ x install MoneyPrinterTurbo
 
 ## 代码洞察
 
-合计: **110,397** 行代码（覆盖前 5 种语言、共 **405** 个文件）。
+合计: **111,338** 行代码（覆盖前 5 种语言、共 **409** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 98,382 | 3,674 | 13,577 | 373 |
-| Json | 9,797 | 0 | 0 | 22 |
-| Toml | 537 | 610 | 157 | 4 |
+| Python | 99,209 | 3,681 | 13,682 | 377 |
+| Json | 9,827 | 0 | 0 | 22 |
+| Toml | 551 | 625 | 160 | 4 |
 | Css | 485 | 44 | 86 | 3 |
 | Rust | 423 | 7 | 25 | 3 |
 
@@ -31,36 +31,36 @@ x install MoneyPrinterTurbo
 
 ## 发布
 
-- **最新版本**: `v1.3.11` (2026-11-23)
-- **最近提交**: 2026-12-03
+- **最新版本**: `v1.3.12` (2026-12-08)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 148,138 · **Fork**: 23,934 · **开放 issue**: 856 · **贡献者**: 183
+- **Star**: 148,343 · **Fork**: 23,975 · **开放 issue**: 856 · **贡献者**: 185
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 629 · **开放 PR**: 82 · **已关闭 issue**: 839 · **开放 issue**: 17 · **提交数**: 1307
+- **发布数**: 25 · **已合并 PR**: 632 · **开放 PR**: 82 · **已关闭 issue**: 841 · **开放 issue**: 15 · **提交数**: 1316
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 44 | 27 | 8 | 10 | 45 |
-| last60d | 2026-10-08 | 3 | 157 | 55 | 27 | 11 | 155 |
-| 90d | 2026-09-08 | 5 | 379 | 67 | 40 | 14 | 417 |
-| last180d | 2026-06-10 | 12 | 455 | 82 | 131 | 17 | 620 |
-| 360d | 2025-12-12 | 15 | 483 | 82 | 237 | 17 | 743 |
-| last720d | 2024-12-17 | 18 | 517 | 82 | 418 | 17 | 914 |
+| 30d | 2026-11-08 | 2 | 47 | 24 | 10 | 8 | 54 |
+| last60d | 2026-10-09 | 4 | 158 | 55 | 29 | 9 | 164 |
+| 90d | 2026-09-09 | 6 | 381 | 67 | 40 | 12 | 426 |
+| last180d | 2026-06-11 | 12 | 454 | 82 | 131 | 15 | 629 |
+| 360d | 2025-12-13 | 16 | 486 | 82 | 239 | 15 | 752 |
+| last720d | 2024-12-18 | 19 | 520 | 82 | 420 | 15 | 923 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [MoneyPrinterTurbo-Desktop-macos-arm64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.11/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | 388.8 MiB | `native/darwin/arm64` |
-| [MoneyPrinterTurbo-Desktop-ubuntu-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.11/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip) | 526.9 MiB | `other` |
-| [MoneyPrinterTurbo-Desktop-windows-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.11/MoneyPrinterTurbo-Desktop-windows-x64.zip) | 434.4 MiB | `native/win/x64` |
+| [MoneyPrinterTurbo-Desktop-macos-arm64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | 388.5 MiB | `native/darwin/arm64` |
+| [MoneyPrinterTurbo-Desktop-ubuntu-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip) | 526.8 MiB | `other` |
+| [MoneyPrinterTurbo-Desktop-windows-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-windows-x64.zip) | 434.2 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ MoneyPrinterTurbo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:40:34Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:23:18Z._
