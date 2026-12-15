@@ -14,15 +14,15 @@ x install MoneyPrinterTurbo
 
 ## Code insight
 
-Total: **119,749** lines of code across **590** files in the top 5 languages.
+Total: **120,023** lines of code across **592** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 106,181 | 3,749 | 15,132 | 559 |
-| Json | 9,930 | 0 | 0 | 19 |
-| Css | 1,366 | 76 | 126 | 5 |
-| Toml | 565 | 643 | 163 | 4 |
-| JavaScript | 450 | 10 | 19 | 3 |
+| Python | 106,240 | 3,749 | 15,139 | 561 |
+| Json | 9,938 | 0 | 0 | 19 |
+| Css | 1,418 | 79 | 132 | 5 |
+| JavaScript | 597 | 12 | 25 | 3 |
+| Toml | 571 | 650 | 165 | 4 |
 
 ## Source
 
@@ -31,36 +31,36 @@ Total: **119,749** lines of code across **590** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.12` (2026-12-08)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.3.13` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 149,157 · **Forks**: 24,100 · **Open issues**: 860 · **Contributors**: 192
+- **Stars**: 149,290 · **Forks**: 24,103 · **Open issues**: 860 · **Contributors**: 194
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 643 · **Open PRs**: 89 · **Closed issues**: 842 · **Open issues**: 18 · **Commits**: 1331
+- **Releases**: 26 · **Merged PRs**: 645 · **Open PRs**: 89 · **Closed issues**: 843 · **Open issues**: 17 · **Commits**: 1335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 48 | 27 | 9 | 9 | 57 |
-| last60d | 2026-10-15 | 4 | 131 | 52 | 25 | 12 | 150 |
-| 90d | 2026-09-15 | 5 | 363 | 74 | 37 | 15 | 404 |
-| last180d | 2026-06-17 | 12 | 458 | 89 | 125 | 18 | 639 |
-| 360d | 2025-12-19 | 16 | 497 | 89 | 240 | 18 | 767 |
-| last720d | 2024-12-24 | 19 | 531 | 89 | 419 | 18 | 938 |
+| 30d | 2026-11-15 | 3 | 49 | 27 | 10 | 8 | 61 |
+| last60d | 2026-10-16 | 5 | 130 | 49 | 26 | 11 | 154 |
+| 90d | 2026-09-16 | 6 | 352 | 73 | 37 | 14 | 408 |
+| last180d | 2026-06-18 | 13 | 460 | 89 | 122 | 17 | 643 |
+| 360d | 2025-12-20 | 17 | 499 | 89 | 241 | 17 | 771 |
+| last720d | 2024-12-25 | 20 | 533 | 89 | 420 | 17 | 941 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [MoneyPrinterTurbo-Desktop-macos-arm64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | 388.6 MiB | `native/darwin/arm64` |
-| [MoneyPrinterTurbo-Desktop-ubuntu-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip) | 526.8 MiB | `other` |
-| [MoneyPrinterTurbo-Desktop-windows-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.12/MoneyPrinterTurbo-Desktop-windows-x64.zip) | 434.2 MiB | `native/win/x64` |
+| [MoneyPrinterTurbo-Desktop-macos-arm64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.13/MoneyPrinterTurbo-Desktop-macos-arm64.zip) | 388.9 MiB | `native/darwin/arm64` |
+| [MoneyPrinterTurbo-Desktop-ubuntu-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.13/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip) | 527.1 MiB | `other` |
+| [MoneyPrinterTurbo-Desktop-windows-x64.zip](https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.13/MoneyPrinterTurbo-Desktop-windows-x64.zip) | 434.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for MoneyPrinterTurbo lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:31:35Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:49:22Z._
