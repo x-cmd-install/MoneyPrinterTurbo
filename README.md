@@ -14,14 +14,14 @@ x install MoneyPrinterTurbo
 
 ## Code insight
 
-Total: **140,245** lines of code across **674** files in the top 5 languages.
+Total: **141,501** lines of code across **679** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 125,871 | 4,275 | 18,104 | 643 |
-| Json | 10,428 | 0 | 0 | 19 |
+| Python | 127,120 | 4,343 | 18,275 | 648 |
+| Json | 10,432 | 0 | 0 | 19 |
 | Css | 1,418 | 79 | 132 | 5 |
-| Toml | 670 | 849 | 192 | 4 |
+| Toml | 673 | 858 | 194 | 4 |
 | JavaScript | 597 | 12 | 25 | 3 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **140,245** lines of code across **674** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.14` (2026-12-26)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 150,979 · **Forks**: 24,411 · **Open issues**: 863 · **Contributors**: 241
+- **Stars**: 151,107 · **Forks**: 24,440 · **Open issues**: 863 · **Contributors**: 246
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 736 · **Open PRs**: 92 · **Closed issues**: 845 · **Open issues**: 18 · **Commits**: 1466
+- **Releases**: 27 · **Merged PRs**: 763 · **Open PRs**: 96 · **Closed issues**: 849 · **Open issues**: 14 · **Commits**: 1524
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 113 | 23 | 6 | 6 | 134 |
-| last60d | 2026-10-28 | 5 | 189 | 43 | 20 | 11 | 204 |
-| 90d | 2026-09-28 | 7 | 375 | 72 | 36 | 14 | 354 |
-| last180d | 2026-06-30 | 14 | 544 | 92 | 114 | 18 | 730 |
-| 360d | 2026-01-01 | 18 | 589 | 92 | 242 | 18 | 876 |
-| last720d | 2025-01-06 | 21 | 624 | 92 | 419 | 18 | 1072 |
+| 30d | 2026-11-28 | 3 | 137 | 27 | 6 | 6 | 165 |
+| last60d | 2026-10-29 | 5 | 208 | 47 | 22 | 9 | 235 |
+| 90d | 2026-09-29 | 7 | 402 | 75 | 39 | 11 | 385 |
+| last180d | 2026-07-01 | 14 | 572 | 96 | 118 | 14 | 761 |
+| 360d | 2026-01-02 | 18 | 617 | 96 | 246 | 14 | 907 |
+| last720d | 2025-01-07 | 21 | 652 | 96 | 422 | 14 | 1130 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for MoneyPrinterTurbo lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:56:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:55:24Z._
