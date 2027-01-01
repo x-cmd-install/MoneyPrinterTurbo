@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 407986201,
       "digest": "sha256:df52478ae02c88daa57861f00f084c52d832b9a590b62c2f0fc1cc28892bbae5",
-      "download_count": 946,
+      "download_count": 1096,
       "created_at": "2026-12-26T05:32:58Z",
       "updated_at": "2026-12-26T05:36:21Z",
       "browser_download_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-macos-arm64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 552911750,
       "digest": "sha256:369bb306d223cbe0dfc8cd20a0b99b1a0c85915223fd2ba33fec1bb5b0178cbf",
-      "download_count": 330,
+      "download_count": 379,
       "created_at": "2026-12-26T05:32:58Z",
       "updated_at": "2026-12-26T05:36:37Z",
       "browser_download_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 455725534,
       "digest": "sha256:fc98883fbf5f9e03021ff1b17cd64a0e2ced018cb029f83a4b1a165c2fe5ed1a",
-      "download_count": 5677,
+      "download_count": 6684,
       "created_at": "2026-12-26T05:32:58Z",
       "updated_at": "2026-12-26T05:36:42Z",
       "browser_download_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-windows-x64.zip"
